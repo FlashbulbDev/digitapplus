@@ -1,8 +1,8 @@
 # Digitap+
 
-Onofficiële browserextensie voor Digitap (de Moodle van AP Hogeschool) voor
+Onofficiële browserextensie voor de leeromgeving (Moodle) voor
 docenten: sneller beoordelen, punten naar iBaMaFlex, pasfoto's en sneltoetsen.
-Digitap+ is geen product van AP Hogeschool.
+Digitap+ is geen product van de school.
 
 Deze repository bevat enkel:
 
